@@ -1,30 +1,44 @@
-# Agency Ops
+# 🎯 Agency Ops Steroid
 
-**Agency Ops for small business — local-first, offline automation and AI agents for planning, tracking, reminders and follow-up, with humans in charge.**
+**Utilisation, retainers and project margin for agencies.**
 
-![Agency Ops](assets/hero.svg)
+Twelve calculators with real business formulas, live results, favourites, copyable summaries, JSON import/export — plus a local **Projects & retainers** board to track the real thing. One file, runs entirely in your browser, built for marketing, design and dev agencies who want the number now, not another subscription.
 
-## What it does
+![Agency Ops Steroid](assets/hero.svg)
 
-- Plan and prioritise work without a cloud account.
-- Track items, people, money and deadlines locally.
-- Draft reminders and follow-ups; a human approves before anything is sent.
-- Works offline in the browser; data stays in localStorage on your device.
+## Try it
 
-## Run it
+Open `index.html`, or use the live page: https://m1000coder.github.io/agency-ops-steroid/
 
-Open the GitHub Pages site, or open `index.html` in any modern browser. No build step, no dependencies.
+Pick a tool, type your numbers, read the result. Add entries to the Projects & retainers board; everything is remembered on this device only.
 
-## Agents
+## The 12 tools
 
-- **agency-ops-planner** — Plan the day, week and priorities.
-- **agency-ops-tracker** — Track status, stock, money and deadlines.
-- **agency-ops-follow-up** — Draft reminders and follow-up messages for human approval.
+- **Billable utilisation** (%)
+- **Effective hourly rate** (€/hour)
+- **Project margin** (%)
+- **Retainer share** (%)
+- **Client concentration** (%)
+- **Proposal win rate** (%)
+- **Scope creep hours** (h)
+- **Revenue per employee** (€/month)
+- **Overdue invoices** (€)
+- **Freelancer cost share** (%)
+- **Pipeline coverage** (x)
+- **Break-even utilisation** (%)
 
-## Topics
+## Inspired by what works, built original
 
-`agency-ops` · `business` · `automation` · `ai-agents` · `local-first` · `offline`
+The functions here — planning, booking, pipeline, occupancy and margin tracking — are the ones that made large business platforms successful. This is an original, local-first take: own name, own code, no affiliation, no account, and your data never leaves your device.
 
-## Licence
+## Honest limits
 
-MIT — see [LICENSE](LICENSE).
+- Estimates from standard formulas and the assumptions shown in each field — verify critical values (money, safety, law, health) before acting.
+- Local-first means no shared multi-user sync, no payments and no automatic reminders; export JSON to back up or move your board.
+- Nothing is uploaded: no tracking, works offline after first load.
+
+## Run the tests
+
+```bash
+node tests/test.js
+```

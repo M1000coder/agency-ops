@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Billable utilisation",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Billable hours",
+    "default": 920.0
+   },
+   {
+    "label": "Available hours",
+    "default": 1280.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Effective hourly rate",
+  "unit": "\u20ac/hour",
+  "fields": [
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 84600.0
+   },
+   {
+    "label": "Billable hours",
+    "default": 920.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Project margin",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Project revenue (\u20ac)",
+    "default": 24000.0
+   },
+   {
+    "label": "Delivery cost (\u20ac)",
+    "default": 15200.0
+   }
+  ],
+  "expr": "(a-b)/a*100"
+ },
+ {
+  "name": "Retainer share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Retainer revenue (\u20ac)",
+    "default": 46800.0
+   },
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 84600.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Client concentration",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Top client revenue (\u20ac)",
+    "default": 19800.0
+   },
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 84600.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Proposal win rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Won",
+    "default": 7.0
+   },
+   {
+    "label": "Proposals",
+    "default": 19.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Scope creep hours",
+  "unit": "h",
+  "fields": [
+   {
+    "label": "Delivered hours",
+    "default": 214.0
+   },
+   {
+    "label": "Estimated hours",
+    "default": 180.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Revenue per employee",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 84600.0
+   },
+   {
+    "label": "Team",
+    "default": 11.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Overdue invoices",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Invoiced (\u20ac)",
+    "default": 91200.0
+   },
+   {
+    "label": "Paid (\u20ac)",
+    "default": 76400.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Freelancer cost share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Freelancer cost (\u20ac)",
+    "default": 12400.0
+   },
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 84600.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Pipeline coverage",
+  "unit": "x",
+  "fields": [
+   {
+    "label": "Pipeline (\u20ac)",
+    "default": 168000.0
+   },
+   {
+    "label": "Monthly target (\u20ac)",
+    "default": 84600.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Break-even utilisation",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Costs (\u20ac)",
+    "default": 71200.0
+   },
+   {
+    "label": "Available hours",
+    "default": 1280.0
+   },
+   {
+    "label": "Rate (\u20ac)",
+    "default": 95.0
+   }
+  ],
+  "expr": "a/(b*c)*100"
+ }
+]
