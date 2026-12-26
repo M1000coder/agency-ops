@@ -1,0 +1,26 @@
+{
+  "name": "agency-ops",
+  "tagline": "Agency Ops for small business \u2014 local-first, offline automation and AI agents for planning, tracking, reminders and follow-up, with humans in charge.",
+  "topics": [
+    "agency-ops",
+    "business",
+    "automation",
+    "ai-agents",
+    "local-first",
+    "offline"
+  ],
+  "agents": [
+    {
+      "name": "agency-ops-planner",
+      "role": "Plan the day, week and priorities"
+    },
+    {
+      "name": "agency-ops-tracker",
+      "role": "Track status, stock, money and deadlines"
+    },
+    {
+      "name": "agency-ops-follow-up",
+      "role": "Draft reminders and follow-up messages for human approval"
+    }
+  ]
+}
